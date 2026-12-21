@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operator's Edge AI Growth Lab | Victory Vision</title>
+<meta name="description" content="Operator's Edge AI Growth Lab teaches relationship-driven professionals a repeatable business-development method, then Victory Vision helps you run it every day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #0a3161;
+  --accent: #bb133e;
+  --accent-dark: #970f31;
+  --highlight: #fd7e14;
+  --ink: #1a2230;
+  --ink-soft: #4a5568;
+  --bg: #ffffff;
+  --bg-alt: #f6f8fb;
+  --on-dark: #ffffff;
+  --on-dark-soft: #d6e0ee;
+  --line: #dde3ec;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(10, 49, 97, 0.10);
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  --font-serif: Georgia, 'Times New Roman', serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: var(--primary); }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  color: var(--primary);
+  line-height: 1.18;
+  margin: 0 0 14px;
+  font-weight: 300;
+}
+
+h1 em, h2 em, h3 em, h4 em { font-style: italic; font-weight: 300; }
+
+h1 { font-size: clamp(2.2rem, 4.6vw, 3.5rem); letter-spacing: -0.01em; }
+h2 { font-size: clamp(1.8rem, 3.2vw, 2.5rem); }
+h3 { font-size: 1.3rem; }
+
+p { margin: 0 0 16px; }
+
+.container {
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.narrow { max-width: 780px; }
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+
+.section { padding: 88px 0; }
+.section-alt { background: var(--bg-alt); }
+
+.section-head { max-width: 720px; margin-bottom: 48px; }
+.section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+.section-head p { color: var(--ink-soft); font-size: 1.08rem; }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1;
+  padding: 16px 28px;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(187, 19, 62, 0.28);
+}
+.btn-primary:hover { background: var(--accent-dark); transform: translateY(-2px); }
+
+.btn-secondary {
+  background: transparent;
+  color: var(--primary);
+  border-color: var(--primary);
+}
+.btn-secondary:hover { background: var(--primary); color: #ffffff; transform: translateY(-2px); }
+
+.btn-sm { padding: 12px 20px; font-size: 0.92rem; }
+
+.btn:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--highlight);
+  outline-offset: 3px;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.97);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(8px);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 72px;
+  gap: 20px;
+}
+
+.brand { display: flex; align-items: center; text-decoration: none; }
+.brand img { height: 40px; width: auto; }
+
+.nav { display: flex; align-items: center; gap: 28px; }
+.nav a.link {
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+.nav a.link:hover { color: var(--accent); }
+
+/* Hero */
+.hero {
+  position: relative;
+  background:
+    radial-gradient(900px 420px at 90% -10%, rgba(10, 49, 97, 0.08), transparent 60%),
+    linear-gradient(180deg, #ffffff 0%, var(--bg-alt) 100%);
+  padding: 84px 0 96px;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.hero h1 em {
+  font-style: italic;
+  font-weight: 300;
+  color: var(--accent);
+}
+
+.hero .lead {
+  font-size: 1.18rem;
+  color: var(--ink-soft);
+  max-width: 580px;
+  margin-bottom: 30px;
+}
+
+.cta-row { display: flex; flex-wrap: wrap; gap: 14px; }
+
+.hero-note {
+  margin-top: 22px;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.hero-card {
+  background: var(--primary);
+  color: var(--on-dark);
+  border-radius: 20px;
+  padding: 32px 30px;
+  box-shadow: 0 24px 50px rgba(10, 49, 97, 0.28);
+  border-top: 5px solid var(--highlight);
+}
+
+.hero-card h2,
+.hero-card h3 { color: var(--on-dark); }
+
+.hero-card .tag {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #ffd8b5;
+  margin-bottom: 10px;
+}
+
+.hero-card p { color: var(--on-dark-soft); font-size: 0.98rem; }
+
+.loop-list {
+  list-style: none;
+  margin: 18px 0 20px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.loop-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #ffffff;
+}
+
+.loop-list li span {
+  flex: 0 0 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--highlight);
+  color: #1a2230;
+  font-size: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-card .tagline {
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+/* About */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.about-grid p { color: var(--ink-soft); }
+.about-grid p strong { color: var(--ink); }
+
+.stat-stack { display: grid; gap: 16px; }
+
+.stat {
+  background: var(--bg-alt);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  padding: 20px 24px;
+}
+
+.stat h3 { margin-bottom: 6px; font-size: 1.15rem; }
+.stat p { margin: 0; color: var(--ink-soft); font-size: 0.98rem; }
+
+/* Cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.card {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 32px 28px;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--primary);
+  box-shadow: 0 16px 36px rgba(10, 49, 97, 0.16);
+}
+
+.card .icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: #e8eef7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.card .icon svg { width: 30px; height: 30px; }
+.card p { color: var(--ink-soft); margin: 0; }
+
+/* Engine comparison */
+.engine-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.engine {
+  border-radius: var(--radius);
+  padding: 36px 32px;
+}
+
+.engine.teach {
+  background: var(--bg);
+  border: 2px solid var(--primary);
+}
+
+.engine.run {
+  background: var(--primary);
+  border: 2px solid var(--primary);
+}
+
+.engine.run h3,
+.engine.run p,
+.engine.run li { color: var(--on-dark); }
+
+.engine.run .eyebrow { color: #ffd0a6; }
+
+.engine .eyebrow { margin-bottom: 8px; }
+.engine h3 { font-size: 1.5rem; }
+
+.engine ul {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.engine li {
+  position: relative;
+  padding-left: 28px;
+  color: var(--ink-soft);
+}
+
+.engine li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--highlight);
+}
+
+.engine.teach p { color: var(--ink-soft); }
+
+/* Who this is for (dark) */
+.dark-section {
+  background: var(--primary);
+  color: var(--on-dark);
+}
+
+.dark-section h2,
+.dark-section h3 { color: var(--on-dark); }
+
+.dark-section p { color: var(--on-dark-soft); }
+
+.dark-section .eyebrow { color: #ffd0a6; }
+
+.who-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.who-grid .lead { font-size: 1.1rem; color: var(--on-dark); }
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chips li {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.qualify {
+  margin-top: 28px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-left: 4px solid var(--highlight);
+  border-radius: 10px;
+  padding: 20px 22px;
+}
+
+.qualify h3 { font-size: 1.1rem; margin-bottom: 6px; }
+.qualify p { margin: 0; color: #ffffff; font-size: 0.98rem; }
+
+.pain-quote {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  line-height: 1.5;
+  color: #ffffff;
+  border-left: 4px solid var(--highlight);
+  padding-left: 20px;
+  margin: 0 0 28px;
+}
+
+/* Networks */
+.network-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.network {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 30px 28px;
+  box-shadow: var(--shadow);
+}
+
+.network:nth-child(2) { border-top-color: var(--accent); }
+.network p { color: var(--ink-soft); margin: 0; }
+
+.network-foot {
+  margin-top: 28px;
+  background: #e8eef7;
+  border-radius: var(--radius);
+  padding: 24px 28px;
+  color: var(--ink);
+}
+
+.network-foot p { margin: 0; }
+
+/* Steps */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  counter-reset: step;
+}
+
+.step {
+  position: relative;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 36px 28px 30px;
+  box-shadow: var(--shadow);
+}
+
+.step .num {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 1.15rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.step p { color: var(--ink-soft); margin: 0; }
+
+.chain {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px 10px;
+}
+
+.chain span {
+  background: var(--primary);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  padding: 9px 16px;
+  border-radius: 8px;
+}
+
+.chain i {
+  font-style: normal;
+  color: var(--accent);
+  font-weight: 800;
+}
+
+/* FAQ */
+.faq { max-width: 780px; margin: 0 auto; display: grid; gap: 12px; }
+
+.faq details {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0 22px;
+}
+
+.faq summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--primary);
+  padding: 18px 0;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+}
+
+.faq summary::-webkit-details-marker { display: none; }
+
+.faq summary::after {
+  content: "+";
+  font-size: 1.5rem;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.faq details[open] summary::after { content: "\2212"; }
+
+.faq details p { color: var(--ink-soft); padding-bottom: 18px; margin: 0; }
+
+/* Form */
+.form-section {
+  background: var(--bg-alt);
+  border-top: 1px solid var(--line);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.form-copy p { color: var(--ink-soft); }
+
+.checklist {
+  list-style: none;
+  margin: 22px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.checklist li {
+  position: relative;
+  padding-left: 34px;
+  color: var(--ink);
+}
+
+.checklist li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--primary) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat;
+}
+
+.form-card {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--accent);
+  border-radius: 18px;
+  padding: 36px 34px;
+  box-shadow: 0 18px 44px rgba(10, 49, 97, 0.14);
+}
+
+.form-card h3 { font-size: 1.5rem; margin-bottom: 6px; }
+.form-card .sub { color: var(--ink-soft); font-size: 0.98rem; margin-bottom: 22px; }
+
+.field { margin-bottom: 16px; }
+
+.field label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+.field input {
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--ink);
+  background: #ffffff;
+  border: 1.5px solid #b9c4d4;
+  border-radius: 9px;
+  padding: 14px 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field input:hover { border-color: var(--primary); }
+
+.field input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(10, 49, 97, 0.18);
+}
+
+.form-card .btn { width: 100%; margin-top: 8px; padding: 18px 28px; font-size: 1.05rem; }
+
+.fine {
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  margin: 14px 0 0;
+  text-align: center;
+}
+
+.alt-book {
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+.alt-book a { font-weight: 700; color: var(--accent); }
+
+/* Disclosure */
+.disclosure {
+  background: #ffffff;
+  border-top: 1px solid var(--line);
+  padding: 32px 0;
+}
+
+.disclosure p {
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.disclosure strong { color: var(--ink); }
+
+/* Footer */
+.site-footer {
+  background: var(--primary);
+  color: var(--on-dark);
+  padding: 44px 0 36px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.footer-brand {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 300;
+  color: #ffffff;
+  margin: 0 0 4px;
+}
+
+.footer-copy { margin: 0; color: var(--on-dark-soft); font-size: 0.92rem; }
+
+.footer-links {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.footer-links a:hover { border-bottom-color: var(--highlight); }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .section { padding: 72px 0; }
+  .hero { padding: 64px 0 72px; }
+  .hero-grid,
+  .about-grid,
+  .who-grid,
+  .form-grid { grid-template-columns: 1fr; gap: 40px; }
+  .card-grid,
+  .steps { grid-template-columns: 1fr; }
+  .engine-grid,
+  .network-grid { grid-template-columns: 1fr; }
+  .hero .lead { max-width: none; }
+}
+
+@media (max-width: 768px) {
+  body { font-size: 16px; }
+  .container { padding: 0 20px; }
+  .section { padding: 60px 0; }
+  .nav a.link { display: none; }
+  .brand img { height: 34px; }
+  .header-inner { min-height: 64px; }
+  .btn-sm { padding: 11px 16px; font-size: 0.88rem; }
+  .cta-row .btn { width: 100%; }
+  .loop-list { grid-template-columns: 1fr; }
+  .form-card { padding: 28px 22px; }
+  .engine { padding: 28px 24px; }
+  .footer-inner { flex-direction: column; align-items: flex-start; }
+  .chain span { font-size: 0.74rem; padding: 7px 11px; }
+}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18090497137"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18090497137');</script>
+<script>(function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:'97225334'};o.q=w[u],w[u]=new UET(o),w[u].push('pageLoad')},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=='loaded'&&s!=='complete'||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,'script','//bat.bing.com/bat.js','uetq');</script>
+<script type="text/javascript">_linkedin_partner_id='8929812';window._linkedin_data_partner_ids=window._linkedin_data_partner_ids||[];window._linkedin_data_partner_ids.push(_linkedin_partner_id);</script><script type="text/javascript">(function(l){if(!l){window.lintrk=function(a,b){window.lintrk.q.push([a,b])};window.lintrk.q=[]}var s=document.getElementsByTagName('script')[0];var b=document.createElement('script');b.type='text/javascript';b.async=true;b.src='https://snap.licdn.com/li.lms-analytics/insight.min.js';s.parentNode.insertBefore(b,s);})(window.lintrk);</script>
+</head>
+<body>
+
+<!-- Sticky header -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Victory Vision home">
+      <img src="https://res.cloudinary.com/dv94te4zt/image/upload/v1753320422/sd4auec2bgofhaleur7o.jpg" alt="Victory Vision logo" style="height:40px;width:auto">
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a class="link" href="#about">About</a>
+      <a class="link" href="#how">How it works</a>
+      <a class="link" href="#faq">FAQ</a>
+      <a class="btn btn-primary btn-sm" href="#join">Join the Growth Lab</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- Section 1: Hero -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Operator&rsquo;s Edge AI Growth Lab</span>
+      <h1>You already know the people. Now build the system that turns them into <em>your next big client.</em></h1>
+      <p class="lead">Operator&rsquo;s Edge teaches relationship-driven professionals a repeatable AI-assisted business-development method: who to contact, what to say, how to follow up, and which activities actually produce revenue.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#join">Join the Growth Lab</a>
+        <a class="btn btn-secondary" href="https://calendar.app.google/NQdpcCKsx1rQtfdn9" target="_blank" rel="noopener">Book a call</a>
+      </div>
+      <p class="hero-note">Built for professionals where one additional client, mandate, placement, or relationship can be worth thousands to millions of dollars.</p>
+    </div>
+
+    <aside class="hero-card" aria-label="The Victory Vision method">
+      <span class="tag">The method you&rsquo;ll learn</span>
+      <h2 style="font-size:1.55rem;">From goal to learning, in one loop</h2>
+      <p>Every week you move through the same eight-step operating cycle, so business development stops being guesswork.</p>
+      <ul class="loop-list">
+        <li><span>1</span>GOAL</li>
+        <li><span>2</span>ICP</li>
+        <li><span>3</span>OFFER</li>
+        <li><span>4</span>TARGET</li>
+        <li><span>5</span>OUTREACH</li>
+        <li><span>6</span>CALL</li>
+        <li><span>7</span>MEETING</li>
+        <li><span>8</span>LEARN</li>
+      </ul>
+      <p class="tagline">Operator&rsquo;s Edge teaches you how to build the engine. Victory Vision helps you run the engine every day.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- Section 2: About -->
+<section class="section" id="about">
+  <div class="container about-grid">
+    <div>
+      <span class="eyebrow">About Victory Vision</span>
+      <h2>An operating system for relationship-driven business development</h2>
+      <p>Victory Vision is an AI-powered business development and relationship activation platform built for executives, founders, advisers, recruiters, investors, consultants, and other relationship-driven professionals.</p>
+      <p>It helps you turn existing relationships and targeted prospect lists into more <strong>qualified conversations, meetings, opportunities, and revenue</strong>, connecting you with the optimal counterparty.</p>
+      <p>Rather than simply generating content, it helps you execute a complete process: prospect targeting, contact management, campaign creation, personalized email and social outreach, follow-up, meeting workflows, content, advertising, and performance analytics in one system.</p>
+    </div>
+    <div class="stat-stack">
+      <div class="stat">
+        <h3>The core pain we solve</h3>
+        <p>&ldquo;I know a lot of people, but I don&rsquo;t have a systematic process for who to contact, what to say, how to follow up, or what&rsquo;s generating revenue.&rdquo;</p>
+      </div>
+      <div class="stat">
+        <h3>Best for large, underused networks</h3>
+        <p>Especially valuable if you have high-value services, long sales cycles, or a business that depends on introductions, referrals, sourcing, or personal credibility.</p>
+      </div>
+      <div class="stat">
+        <h3>Education first, technology second</h3>
+        <p>The Growth Lab is the low-friction on-ramp. You learn the method manually, then use Victory Vision to scale it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section 3: Capabilities -->
+<section class="section section-alt" id="capabilities">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">What you&rsquo;ll be able to do</span>
+      <h2>Three questions every rainmaker needs answered</h2>
+      <p>The Growth Lab gives you the method. Victory Vision gives you the technology to execute it consistently.</p>
+    </div>
+    <div class="card-grid">
+      <article class="card">
+        <div class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0a3161" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="#bb133e" stroke="#bb133e"/><path d="M12 1v4M12 19v4M1 12h4M19 12h4"/></svg>
+        </div>
+        <h3>Know exactly who to contact</h3>
+        <p>Define your ICP and offer, then organize and prioritize the people in your network and target lists. Shared-institution ties and dormant relationships become a ranked starting point instead of a guess.</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0a3161" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/><circle cx="19" cy="6" r="3" fill="#fd7e14" stroke="#fd7e14"/></svg>
+        </div>
+        <h3>Say the right thing, every time</h3>
+        <p>Create personalized email and social outreach that sounds like you and fits the relationship. Structured follow-up and call preparation keep conversations moving toward meetings.</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0a3161" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><rect x="5" y="12" width="3" height="6" rx="1"/><rect x="10.5" y="8" width="3" height="10" rx="1"/><rect x="16" y="4" width="3" height="14" rx="1" fill="#bb133e" stroke="#bb133e"/></svg>
+        </div>
+        <h3>See what actually produces revenue</h3>
+        <p>Track engagement, meetings, and opportunities across every campaign. Learn which messages, channels, and segments work, then do more of what pays.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Section 4: Engine, teach vs run -->
+<section class="section" id="engine">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Two layers, one growth path</span>
+      <h2>Build the engine. Then run it every day.</h2>
+      <p>Start with the education and community. Add the platform when you&rsquo;re ready to scale what&rsquo;s working.</p>
+    </div>
+    <div class="engine-grid">
+      <div class="engine teach">
+        <span class="eyebrow">Operator&rsquo;s Edge AI Growth Lab</span>
+        <h3>Teaches you how to build the engine</h3>
+        <p>The education and community layer where you learn the methodology and improve business development manually.</p>
+        <ul>
+          <li>Learn the strategy and methodology</li>
+          <li>Work through practical field guides</li>
+          <li>Attend live office hours</li>
+          <li>Get accountability and feedback from the community</li>
+        </ul>
+      </div>
+      <div class="engine run">
+        <span class="eyebrow">Victory Vision platform</span>
+        <h3>Helps you run the engine every day</h3>
+        <p>The technology layer that automates and scales many of the workflows you learn in the Growth Lab.</p>
+        <ul>
+          <li>AI-assisted prospect targeting and contact management</li>
+          <li>Multi-channel campaigns with AI-personalized email</li>
+          <li>Follow-up, meeting workflows, and content creation</li>
+          <li>AI performance insights across your pipeline</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section 5: Who this is for (dark) -->
+<section class="section dark-section" id="who">
+  <div class="container who-grid">
+    <div>
+      <span class="eyebrow">Who this is for</span>
+      <h2>Professionals for whom one relationship changes the year</h2>
+      <p class="lead">The Growth Lab is built for relationship-driven professionals and small professional teams of roughly 1&ndash;50 people, from founders and managing partners to recruiters, advisers, and senior rainmakers.</p>
+      <div class="qualify">
+        <h3>The economic test</h3>
+        <p>You&rsquo;re a strong fit if one additional successful customer, search, mandate, capital introduction, placement, or transaction is worth at least $5,000, and an especially strong fit above $25,000.</p>
+      </div>
+    </div>
+    <div>
+      <blockquote class="pain-quote">&ldquo;I know a lot of people, but I don&rsquo;t have a systematic process.&rdquo;</blockquote>
+      <ul class="chips" aria-label="Professionals we serve">
+        <li>Executive search &amp; recruiting</li>
+        <li>Fractional executives</li>
+        <li>Independent consultants</li>
+        <li>Capital markets advisers</li>
+        <li>Investment bankers</li>
+        <li>Private equity &amp; independent sponsors</li>
+        <li>Fund managers &amp; capital raisers</li>
+        <li>Wealth managers</li>
+        <li>Insurance advisers</li>
+        <li>Professional-services partners</li>
+        <li>B2B founders &amp; CEOs</li>
+        <li>Business-development executives</li>
+        <li>High-ticket coaches</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Section 6: Shared networks -->
+<section class="section section-alt" id="networks">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Your strongest way in</span>
+      <h2>Shared networks make outreach repeatable, not awkward</h2>
+      <p>A shared-institution tie plus a dormant multi-year relationship is one of the most reliable ways to start a conversation. You&rsquo;ll learn to use it as a process, not a one-off personal favor.</p>
+    </div>
+    <div class="network-grid">
+      <div class="network">
+        <h3>West Point &amp; the USMA alumni network</h3>
+        <p>A strong shared identity opens doors. Founder Andrew is a West Point graduate, and the method shows how to map and activate this kind of network systematically.</p>
+      </div>
+      <div class="network">
+        <h3>Columbia Business School MBA alumni</h3>
+        <p>Alumni communities are rich with decision-makers, investors, and operators. Learn how to find the right people and reach out with relevance and respect.</p>
+      </div>
+    </div>
+    <div class="network-foot">
+      <p><strong>Your network is different, and that&rsquo;s the point.</strong> The same approach works with your own alma mater, former employers, industry groups, and past clients, and the Growth Lab shows you how to find them.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Section 7: Process -->
+<section class="section" id="how">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">How it works</span>
+      <h2>Three steps from &ldquo;I know people&rdquo; to a working pipeline</h2>
+      <p>A low-friction path that begins with learning and ends with a business-development system you can run daily.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Join and learn the method</h3>
+        <p>Become a member and work through the Operator&rsquo;s Edge methodology and field guides. Set your goal, define your ICP, and shape an offer worth responding to.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>Practice with feedback</h3>
+        <p>Apply the process to real prospects and relationships. Live office hours and community accountability help you sharpen outreach, calls, and follow-up.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>Scale it with Victory Vision</h3>
+        <p>When the manual process works, use the platform to automate targeting, campaigns, follow-up, and analytics. You get more consistency without more busywork.</p>
+      </div>
+    </div>
+    <div class="chain" aria-label="The Victory Vision operating loop">
+      <span>GOAL</span><i>&rarr;</i><span>ICP</span><i>&rarr;</i><span>OFFER</span><i>&rarr;</i><span>TARGET</span><i>&rarr;</i><span>OUTREACH</span><i>&rarr;</i><span>CALL</span><i>&rarr;</i><span>MEETING</span><i>&rarr;</i><span>LEARN</span>
+    </div>
+  </div>
+</section>
+
+<!-- Section 8: FAQ -->
+<section class="section section-alt" id="faq">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Common questions</span>
+      <h2>Before you join</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Do I need Victory Vision to join the Growth Lab?</summary>
+        <p>No. The Growth Lab teaches the methodology so you can improve business development manually. Victory Vision is the optional technology layer for automating and scaling those workflows later.</p>
+      </details>
+      <details>
+        <summary>Is this right for my kind of business?</summary>
+        <p>It&rsquo;s designed for relationship-driven professionals where one additional client, mandate, placement, investor, or transaction is worth at least $5,000. If that describes you, it&rsquo;s likely a fit.</p>
+      </details>
+      <details>
+        <summary>What happens after I submit the form?</summary>
+        <p>We&rsquo;ll follow up by email with next steps for your Growth Lab membership. Where it makes sense, we may also invite you to a conversation about using Victory Vision.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Section 9: Lead form -->
+<section class="section form-section" id="join">
+  <div class="container form-grid">
+    <div class="form-copy">
+      <span class="eyebrow">Join the Growth Lab</span>
+      <h2>Start turning your network into revenue</h2>
+      <p>Tell us a little about you and we&rsquo;ll send your membership next steps. Prefer to talk first? Book a call and we&rsquo;ll walk through it together.</p>
+      <ul class="checklist">
+        <li>Learn the methodology behind the GOAL &rarr; LEARN loop</li>
+        <li>Use practical field guides on real prospects</li>
+        <li>Get live office hours, accountability, and feedback</li>
+        <li>Have a clear path to scale with Victory Vision</li>
+      </ul>
+    </div>
+
+    <div class="form-card">
+      <h3>Reserve your membership</h3>
+      <p class="sub">Four quick fields. No spam, just your next steps.</p>
+      <form action="https://victoryvision.app.n8n.cloud/webhook/engagement/lead-submit" method="POST">
+        <input type="hidden" name="customer_id" value="glaze@vvdoh.com">
+        <input type="hidden" name="slug" value="campaign-mxxjuldf">
+        <input type="hidden" name="source" value="landing">
+
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name" required>
+        </div>
+        <div class="field">
+          <label for="email">Work email</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="you@company.com" required>
+        </div>
+        <div class="field">
+          <label for="company">Company</label>
+          <input type="text" id="company" name="company" autocomplete="organization" placeholder="Your company or firm" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(555) 555-5555">
+        </div>
+        <button type="submit" class="btn btn-primary">Join the Growth Lab</button>
+        <p class="fine">By submitting, you agree to be contacted about Operator&rsquo;s Edge and Victory Vision.</p>
+      </form>
+      <p class="alt-book">Have questions first? <a href="https://calendar.app.google/NQdpcCKsx1rQtfdn9" target="_blank" rel="noopener">Book a call</a> or email <a href="mailto:andrew@victoryvisionai.com">andrew@victoryvisionai.com</a>.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- Disclosure -->
+<section class="disclosure" aria-label="Disclosure">
+  <div class="container">
+    <p><strong>Important disclosure:</strong> Operator&rsquo;s Edge AI Growth Lab and Victory Vision provide business-development education, community, and software tools. They do not provide legal, investment, tax, or financial advice, and nothing on this page is an offer or solicitation to buy or sell any security or financial product. Results depend on many factors, including your market, offer, relationships, and effort, and vary by individual. No specific outcome, number of meetings, or amount of revenue is guaranteed. Examples, dollar figures, and professional categories are illustrative. You are responsible for complying with all laws and regulations that apply to your outreach and business, including email, privacy, and industry-specific rules.</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <p class="footer-brand">Victory Vision</p>
+      <p class="footer-copy">&copy; 2025 Victory Vision. All rights reserved.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#join">Join the Growth Lab</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>window.trackEvent=window.trackEvent||function(){};(function(){var CID="glaze@vvdoh.com",SLUG="campaign-mxxjuldf",PTYPE="landing";var TRACK="https://victoryvision.app.n8n.cloud/webhook/engagement/track";try{var params=new URLSearchParams(window.location.search);var utm={utm_source:params.get("utm_source")||"",utm_medium:params.get("utm_medium")||"",utm_campaign:params.get("utm_campaign")||"",utm_content:params.get("utm_content")||"",utm_term:params.get("utm_term")||""};var vid=localStorage.getItem("vv_vid");if(!vid){vid="v-"+Math.random().toString(36).slice(2,10)+"-"+Date.now();localStorage.setItem("vv_vid",vid);}if(Object.values(utm).some(function(v){return v;}))sessionStorage.setItem("vv_utm",JSON.stringify(utm));var stored=sessionStorage.getItem("vv_utm");if(stored)utm=JSON.parse(stored);fetch(TRACK,{method:"POST",headers:{"Content-Type":"application/json"},keepalive:true,body:JSON.stringify({customer_id:CID,slug:SLUG,page_type:PTYPE,event_type:"page_view",visitor_id:vid,utm:utm,referrer:document.referrer,user_agent:navigator.userAgent,url:window.location.href})}).catch(function(){});document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("form").forEach(function(f){["utm_source","utm_medium","utm_campaign","utm_content","utm_term","visitor_id","slug"].forEach(function(n){var exists=false;for(var k=0;k<f.elements.length;k++){if(f.elements[k].name===n){exists=true;break;}}if(exists)return;var i=document.createElement("input");i.type="hidden";i.name=n;i.value=n==="visitor_id"?vid:(n==="slug"?SLUG:(utm[n]||""));f.appendChild(i);});f.addEventListener("submit",function(){fetch(TRACK,{method:"POST",headers:{"Content-Type":"application/json"},keepalive:true,body:JSON.stringify({customer_id:CID,slug:SLUG,page_type:PTYPE,event_type:"form_submit",visitor_id:vid,utm:utm,url:window.location.href})}).catch(function(){});});});document.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){fetch(TRACK,{method:"POST",headers:{"Content-Type":"application/json"},keepalive:true,body:JSON.stringify({customer_id:CID,slug:SLUG,page_type:PTYPE,event_type:"link_click",visitor_id:vid,utm:utm,url:a.href})}).catch(function(){});});});}catch(e){}})();</script>
+</body>
+</html>
