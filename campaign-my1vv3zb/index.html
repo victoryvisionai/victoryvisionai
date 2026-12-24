@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victory Vision Gold | Introductions to the Executives Who Decide Your Year</title>
+<meta name="description" content="Victory Vision Gold pairs an AI business development platform with Andrew Glaze's personal introductions into a network of about 5,200 top executives. $14,000 per year, limited membership.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #0a3161;
+  --primary-deep: #072447;
+  --accent: #bb133e;
+  --accent-dark: #9a0f33;
+  --highlight: #fd7e14;
+  --ink: #1a2230;
+  --ink-soft: #4a5568;
+  --bg: #ffffff;
+  --bg-alt: #f6f8fb;
+  --on-dark: #ffffff;
+  --on-dark-soft: #d6e0ef;
+  --line: #dde4ee;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(10, 49, 97, 0.10);
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: "Inter", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--accent); }
+h1, h2, h3, h4 {
+  font-family: var(--serif);
+  color: var(--primary);
+  line-height: 1.18;
+  margin: 0 0 16px;
+  font-weight: 300;
+  letter-spacing: -0.01em;
+}
+h1 em, h2 em, h3 em, h4 em { font-style: italic; font-weight: 300; color: var(--accent); }
+p { margin: 0 0 16px; }
+ul { margin: 0; padding: 0; list-style: none; }
+
+.container { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+.narrow { max-width: 820px; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+  padding: 16px 28px;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color .2s ease, transform .2s ease, box-shadow .2s ease, color .2s ease, border-color .2s ease;
+}
+.btn-primary { background: var(--accent); color: #ffffff; box-shadow: 0 6px 16px rgba(187, 19, 62, 0.28); }
+.btn-primary:hover, .btn-primary:focus-visible { background: var(--accent-dark); transform: translateY(-1px); }
+.btn-secondary { background: transparent; color: var(--primary); border-color: var(--primary); }
+.btn-secondary:hover, .btn-secondary:focus-visible { background: var(--primary); color: #ffffff; }
+.btn-small { padding: 12px 20px; font-size: 15px; }
+.btn-block { width: 100%; }
+:focus-visible { outline: 3px solid var(--highlight); outline-offset: 2px; }
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 72px;
+  gap: 16px;
+}
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.brand-name { font-family: var(--serif); font-weight: 400; color: var(--primary); font-size: 20px; letter-spacing: -0.01em; }
+.header-right { display: flex; align-items: center; gap: 24px; }
+.header-link { color: var(--primary); font-weight: 600; text-decoration: none; font-size: 15px; }
+.header-link:hover { color: var(--accent); }
+
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(180deg, var(--bg-alt) 0%, #ffffff 100%);
+  padding: 84px 0 92px;
+  border-bottom: 1px solid var(--line);
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 56px;
+  align-items: center;
+}
+.eyebrow {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 18px;
+}
+.hero h1 {
+  font-size: clamp(38px, 5.4vw, 64px);
+  font-weight: 300;
+  margin-bottom: 22px;
+}
+.hero h1 em { color: var(--accent); font-style: italic; }
+.hero .sub {
+  font-size: 20px;
+  color: var(--ink-soft);
+  max-width: 640px;
+  margin-bottom: 32px;
+}
+.cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 22px; }
+.hero-note { font-size: 14px; color: var(--ink-soft); margin: 0; }
+
+.glance {
+  background: var(--primary);
+  color: var(--on-dark);
+  border-radius: 18px;
+  padding: 32px 30px;
+  box-shadow: 0 18px 40px rgba(10, 49, 97, 0.28);
+}
+.glance h2 {
+  font-family: var(--sans);
+  color: var(--on-dark);
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+.glance-item { padding: 16px 0; border-top: 1px solid rgba(255, 255, 255, 0.22); }
+.glance-item:first-of-type { border-top: 0; padding-top: 0; }
+.glance-num { display: block; font-family: var(--serif); font-size: 38px; font-weight: 300; color: var(--on-dark); line-height: 1.1; }
+.glance-label { display: block; color: var(--on-dark-soft); font-size: 15px; margin-top: 4px; }
+
+/* ---------- Sections ---------- */
+section { padding: 88px 0; }
+.alt { background: var(--bg-alt); }
+.section-head { max-width: 760px; margin-bottom: 48px; }
+.section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+.section-head h2 { font-size: clamp(30px, 3.8vw, 44px); }
+.section-head p { font-size: 19px; color: var(--ink-soft); margin: 0; }
+.kicker {
+  display: block;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+/* ---------- About ---------- */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 56px;
+  align-items: start;
+}
+.about-copy h2 { font-size: clamp(30px, 3.8vw, 44px); }
+.about-copy p { color: var(--ink); font-size: 18px; }
+.about-copy p.soft { color: var(--ink-soft); }
+.bio-card {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 30px;
+  box-shadow: var(--shadow);
+}
+.bio-card h3 { font-size: 26px; margin-bottom: 4px; }
+.bio-role { color: var(--ink-soft); font-size: 15px; margin-bottom: 20px; }
+.bio-list li {
+  display: flex;
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 16px;
+}
+.bio-list svg { flex: 0 0 22px; margin-top: 3px; }
+
+/* ---------- Capabilities ---------- */
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.card {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 34px 30px;
+  box-shadow: var(--shadow);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(10, 49, 97, 0.16); }
+.icon-wrap {
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  background: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+}
+.card h3 { font-size: 24px; }
+.card p { color: var(--ink-soft); margin: 0; font-size: 16.5px; }
+.community {
+  margin-top: 28px;
+  background: #ffffff;
+  border: 1px dashed var(--primary);
+  border-radius: var(--radius);
+  padding: 24px 30px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.community svg { flex: 0 0 40px; }
+.community p { margin: 0; color: var(--ink); }
+.community strong { color: var(--primary); }
+
+/* ---------- Proof (dark) ---------- */
+.proof { background: var(--primary); color: var(--on-dark); }
+.proof h2, .proof h3 { color: var(--on-dark); }
+.proof h2 em { color: var(--highlight); }
+.proof .kicker { color: #ffd2a8; }
+.proof-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 56px;
+  align-items: center;
+}
+.proof h2 { font-size: clamp(30px, 3.8vw, 44px); }
+.proof p { color: var(--on-dark-soft); font-size: 18px; }
+.proof .fine { font-size: 14px; color: var(--on-dark-soft); margin-top: 20px; margin-bottom: 0; }
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.stat {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: var(--radius);
+  padding: 24px 20px;
+}
+.stat .n { display: block; font-family: var(--serif); font-size: 40px; font-weight: 300; color: #ffffff; line-height: 1.05; }
+.stat .l { display: block; margin-top: 8px; font-size: 14.5px; color: var(--on-dark-soft); line-height: 1.4; }
+
+/* ---------- Who it's for ---------- */
+.fit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 8px; }
+.fit-box {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 32px 30px;
+  box-shadow: var(--shadow);
+}
+.fit-box.yes { border-top: 5px solid var(--primary); }
+.fit-box.no { border-top: 5px solid var(--accent); }
+.fit-box h3 { font-size: 24px; margin-bottom: 18px; }
+.fit-box li {
+  display: flex;
+  gap: 12px;
+  padding: 9px 0;
+  color: var(--ink);
+  font-size: 16.5px;
+}
+.fit-box li svg { flex: 0 0 22px; margin-top: 3px; }
+.fit-lead { font-size: 19px; color: var(--ink); max-width: 820px; margin-bottom: 14px; }
+.segments { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 36px; }
+.chip {
+  background: #ffffff;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 14.5px;
+  padding: 8px 16px;
+  border-radius: 999px;
+}
+
+/* ---------- Process ---------- */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.step {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 40px 30px 32px;
+}
+.step-num {
+  position: absolute;
+  top: -22px;
+  left: 28px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #ffffff;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 14px rgba(187, 19, 62, 0.3);
+}
+.step h3 { font-size: 23px; }
+.step p { color: var(--ink-soft); margin: 0; font-size: 16.5px; }
+
+/* ---------- Offer ---------- */
+.offer-box {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.offer-price { background: var(--primary); color: var(--on-dark); padding: 44px 36px; }
+.offer-price h3 { font-family: var(--sans); color: var(--on-dark); font-size: 14px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 18px; }
+.price { font-family: var(--serif); font-size: 58px; font-weight: 300; color: #ffffff; line-height: 1; }
+.price small { font-family: var(--sans); font-size: 18px; font-weight: 500; color: var(--on-dark-soft); }
+.offer-price p { color: var(--on-dark-soft); font-size: 16px; margin: 18px 0 26px; }
+.offer-list { padding: 40px 36px; }
+.offer-list li {
+  display: flex;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 16.5px;
+}
+.offer-list li:last-child { border-bottom: 0; }
+.offer-list svg { flex: 0 0 22px; margin-top: 3px; }
+.offer-list strong { color: var(--primary); }
+
+/* ---------- Form ---------- */
+.lead { background: var(--bg-alt); }
+.lead-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 56px;
+  align-items: start;
+}
+.lead-copy h2 { font-size: clamp(30px, 3.8vw, 44px); }
+.lead-copy p { font-size: 18px; color: var(--ink); }
+.lead-copy ul { margin: 22px 0 0; }
+.lead-copy li { display: flex; gap: 12px; padding: 8px 0; color: var(--ink); font-size: 16.5px; }
+.lead-copy li svg { flex: 0 0 22px; margin-top: 3px; }
+.form-card {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--accent);
+  border-radius: 18px;
+  padding: 38px 34px;
+  box-shadow: var(--shadow);
+}
+.form-card h3 { font-size: 28px; margin-bottom: 6px; }
+.form-card .form-sub { color: var(--ink-soft); font-size: 15.5px; margin-bottom: 24px; }
+.field { margin-bottom: 18px; }
+.field label { display: block; font-weight: 600; font-size: 14.5px; color: var(--primary); margin-bottom: 6px; }
+.field input {
+  width: 100%;
+  font-family: var(--sans);
+  font-size: 16px;
+  color: var(--ink);
+  background: #ffffff;
+  border: 1.5px solid #b9c4d4;
+  border-radius: 10px;
+  padding: 14px 16px;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+.field input:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 4px rgba(10, 49, 97, 0.16); }
+.form-fine { font-size: 13px; color: var(--ink-soft); margin: 16px 0 0; line-height: 1.5; }
+.form-alt { text-align: center; margin: 20px 0 0; font-size: 15px; color: var(--ink-soft); }
+
+/* ---------- Disclosure ---------- */
+.disclosure { background: #ffffff; padding: 44px 0; border-top: 1px solid var(--line); }
+.disclosure h2 { font-family: var(--sans); font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--primary); margin-bottom: 12px; }
+.disclosure p { font-size: 13.5px; color: var(--ink-soft); line-height: 1.65; margin-bottom: 10px; }
+
+/* ---------- Footer ---------- */
+.site-footer { background: var(--primary); color: var(--on-dark); padding: 44px 0; }
+.footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.footer-brand { font-family: var(--serif); font-weight: 300; font-size: 22px; color: var(--on-dark); margin: 0 0 4px; }
+.footer-copy { color: var(--on-dark-soft); font-size: 14.5px; margin: 0; }
+.footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+.footer-links a { color: var(--on-dark); font-weight: 600; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(255, 255, 255, 0.4); }
+.footer-links a:hover { border-bottom-color: #ffffff; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+  section { padding: 72px 0; }
+  .hero { padding: 64px 0 72px; }
+  .hero-grid, .about-grid, .proof-grid, .lead-grid { grid-template-columns: 1fr; gap: 40px; }
+  .cards { grid-template-columns: 1fr 1fr; }
+  .steps { grid-template-columns: 1fr; gap: 40px; }
+  .offer-box { grid-template-columns: 1fr; }
+  .glance { max-width: 560px; }
+}
+@media (max-width: 768px) {
+  body { font-size: 16.5px; }
+  section { padding: 60px 0; }
+  .container { padding: 0 20px; }
+  .header-link { display: none; }
+  .brand-name { display: none; }
+  .hero .sub { font-size: 18px; }
+  .cards, .fit-grid, .stats { grid-template-columns: 1fr; }
+  .cta-row .btn { width: 100%; }
+  .community { flex-direction: column; align-items: flex-start; }
+  .form-card { padding: 30px 22px; }
+  .offer-price, .offer-list { padding: 32px 24px; }
+  .price { font-size: 48px; }
+  .footer-inner { flex-direction: column; align-items: flex-start; }
+}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18090497137"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18090497137');</script>
+<script>(function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:'97225334'};o.q=w[u],w[u]=new UET(o),w[u].push('pageLoad')},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=='loaded'&&s!=='complete'||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,'script','//bat.bing.com/bat.js','uetq');</script>
+<script type="text/javascript">_linkedin_partner_id='8929812';window._linkedin_data_partner_ids=window._linkedin_data_partner_ids||[];window._linkedin_data_partner_ids.push(_linkedin_partner_id);</script><script type="text/javascript">(function(l){if(!l){window.lintrk=function(a,b){window.lintrk.q.push([a,b])};window.lintrk.q=[]}var s=document.getElementsByTagName('script')[0];var b=document.createElement('script');b.type='text/javascript';b.async=true;b.src='https://snap.licdn.com/li.lms-analytics/insight.min.js';s.parentNode.insertBefore(b,s);})(window.lintrk);</script>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Victory Vision home">
+      <img src="https://res.cloudinary.com/dv94te4zt/image/upload/v1753320422/sd4auec2bgofhaleur7o.jpg" alt="Victory Vision logo" style="height:40px;width:auto">
+      <span class="brand-name">Victory Vision</span>
+    </a>
+    <div class="header-right">
+      <a class="header-link" href="#how">How it works</a>
+      <a class="btn btn-primary btn-small" href="#apply">Talk to Andrew</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ 1. HERO ============ -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Victory Vision Gold &middot; Limited membership</span>
+      <h1>Get in front of the people who <em>decide your year.</em></h1>
+      <p class="sub">The CEOs and senior finance leaders you need do not take cold meetings. Andrew Glaze has spent about 30 years building relationships with them, and Gold puts his personal introductions and an AI outreach platform to work for your business.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#apply">Request a conversation with Andrew</a>
+        <a class="btn btn-secondary" href="https://calendar.app.google/NQdpcCKsx1rQtfdn9" target="_blank" rel="noopener">Book a call</a>
+      </div>
+      <p class="hero-note">A 30-minute conversation about the one or two people you most need to reach. No obligation.</p>
+    </div>
+
+    <aside class="glance" aria-label="Gold at a glance">
+      <h2>Gold at a glance</h2>
+      <div class="glance-item">
+        <span class="glance-num">~5,200</span>
+        <span class="glance-label">top executives in Andrew's network</span>
+      </div>
+      <div class="glance-item">
+        <span class="glance-num">~30 years</span>
+        <span class="glance-label">building relationships across capital markets, M&amp;A, private credit, executive search and insurance</span>
+      </div>
+      <div class="glance-item">
+        <span class="glance-num">$14,000</span>
+        <span class="glance-label">per year, billed annually, limited by how many members Andrew can work with personally</span>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ 2. ABOUT ============ -->
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-copy">
+      <span class="kicker">Who we are</span>
+      <h2>Built by a deal maker, <em>for deal makers.</em></h2>
+      <p>Victory Vision helps rainmakers and deal makers get in front of the senior, hard-to-reach people who decide their year.</p>
+      <p>Andrew Glaze built it to run his own business development, and he uses it every day. Gold is the result: an AI business development platform paired with Andrew's personal help and introductions into his network of about 5,200 top executives.</p>
+      <p class="soft">This is not a lead list and it is not a volume play. It is a small group of owners, each worked with personally, where the goal is one or two conversations that change the shape of the year.</p>
+    </div>
+
+    <div class="bio-card">
+      <h3>Andrew Glaze, CFA</h3>
+      <p class="bio-role">Founder, Victory Vision</p>
+      <ul class="bio-list">
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#bb133e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          <span>West Point '00 and Iraq War veteran</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#bb133e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          <span>Columbia MBA</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#bb133e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          <span>About 30 years of relationships across capital markets, M&amp;A, private credit, executive search and insurance</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#bb133e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          <span>Runs his own business development on the same platform members get</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. CAPABILITIES ============ -->
+<section class="alt" id="gold">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">What Gold gives you</span>
+      <h2>Andrew's network, Andrew's judgment, and <em>a platform that does the follow-through.</em></h2>
+      <p>Three things working together, so the right introductions happen and the outreach around them never stalls.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="11" r="4"/>
+            <circle cx="23" cy="11" r="4"/>
+            <circle cx="16" cy="24" r="4"/>
+            <path d="M12.5 13.5l2 6M19.5 13.5l-2 6M13 11h6"/>
+          </svg>
+        </div>
+        <h3>Introductions, <em>made personally</em></h3>
+        <p>Andrew introduces you to senior leaders in his network across private equity, hedge funds, alternative asset managers, banks, insurers, family offices and public-company leadership. He does it when the introduction serves both sides, and it is ongoing, not one or two a year.</p>
+      </article>
+
+      <article class="card">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="16" cy="16" r="11"/>
+            <circle cx="16" cy="16" r="6"/>
+            <circle cx="16" cy="16" r="1.5" fill="#ffffff"/>
+          </svg>
+        </div>
+        <h3>Andrew <em>in your corner</em></h3>
+        <p>We start with a working session to name the specific decision-makers who would change your year. Then you get Andrew's judgment on who to reach, in what order and how, with direct access to him along the way.</p>
+      </article>
+
+      <article class="card">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="7" width="24" height="18" rx="3"/>
+            <path d="M5 9l11 9 11-9"/>
+          </svg>
+        </div>
+        <h3>Outreach that <em>runs for you</em></h3>
+        <p>The platform writes in your voice from your real relationship history, then sends, schedules and follows up from your own domain and mailbox, which Victory Vision sets up and warms. You get 15,000 credits a month for email, calls, texts, campaigns and AI video.</p>
+      </article>
+    </div>
+
+    <div class="community">
+      <svg viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="#0a3161" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="20" cy="14" r="6"/>
+        <path d="M7 34c0-7 6-11 13-11s13 4 13 11"/>
+      </svg>
+      <p><strong>Plus the room.</strong> Office hours, group working sessions and the member speaker series, so you are learning alongside other owners who sell to the same hard-to-reach buyers.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. PROOF (dark) ============ -->
+<section class="proof" id="proof">
+  <div class="container proof-grid">
+    <div>
+      <span class="kicker">What one introduction can do</span>
+      <h2>One relationship. <em>Roughly 40% growth.</em></h2>
+      <p>The founder-CEO of a private-equity-focused procurement firm doing about $10M a year was introduced by Andrew to the chairman of a public company. That single introduction produced an engagement worth about $4M.</p>
+      <p>The firm was later acquired by a global consulting firm.</p>
+      <p class="fine">Shown anonymously. Results vary, and Gold does not guarantee introductions or outcomes.</p>
+    </div>
+    <div class="stats" aria-label="Case summary">
+      <div class="stat"><span class="n">1</span><span class="l">introduction from Andrew</span></div>
+      <div class="stat"><span class="n">~$4M</span><span class="l">engagement won</span></div>
+      <div class="stat"><span class="n">~40%</span><span class="l">growth for a $10M firm</span></div>
+      <div class="stat"><span class="n">Acquired</span><span class="l">later, by a global consulting firm</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. WHO THIS IS FOR ============ -->
+<section id="fit">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Who this is for</span>
+      <h2>Established owners who can see <em>exactly who they need to reach.</em></h2>
+    </div>
+
+    <p class="fit-lead">Gold is for the owner, founder or managing partner of a business that already works: no boss, no committee, already producing millions in revenue, with a real client base. You sell high-ticket services or products to CEOs and senior finance leaders who do not take cold meetings, and you can see how one or two introductions would grow your business 20% to 40%.</p>
+
+    <div class="segments" aria-label="Best-fit segments">
+      <span class="chip">Executive search for finance and PE leaders</span>
+      <span class="chip">Insurance and risk producers (D&amp;O, E&amp;O, specialty)</span>
+      <span class="chip">Procurement, operations and value-creation consultants</span>
+      <span class="chip">Software, data and services sold to PE, hedge funds, asset managers and banks</span>
+      <span class="chip">Boutique M&amp;A and C-suite advisory firms</span>
+    </div>
+
+    <div class="fit-grid">
+      <div class="fit-box yes">
+        <h3>Gold is a <em>strong fit</em> if you</h3>
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#0a3161" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+            <span>Run the business yourself and can decide on $14,000 today</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#0a3161" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+            <span>Have clear revenue today and are well capitalized</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#0a3161" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+            <span>Can name a buyer you cannot reach on your own</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#0a3161" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+            <span>Know that one new client is worth hundreds of thousands to millions</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="fit-box no">
+        <h3>Gold is <em>probably not</em> for you if you are</h3>
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#bb133e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            <span>An employee or junior team member who needs approval</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#bb133e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            <span>An early-stage founder without revenue, or a consumer-facing business</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#bb133e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            <span>Seeking investors or capital. That is a separate path and not part of Gold</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#bb133e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            <span>Looking for high-volume cold outreach</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. PROCESS ============ -->
+<section class="alt" id="how">
+  <div class="container">
+    <div class="section-head center">
+      <span class="kicker">How it starts</span>
+      <h2>From a conversation to <em>your first introductions.</em></h2>
+      <p>Three steps, and Andrew is in each one.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <span class="step-num">1</span>
+        <h3>A 30-minute conversation with Andrew</h3>
+        <p>You tell him the one or two people you most need to reach. He tells you honestly whether his network can get you there.</p>
+      </div>
+      <div class="step">
+        <span class="step-num">2</span>
+        <h3>One-on-one setup</h3>
+        <p>If it is a fit, you join Gold. We name your target decision-makers, set up and warm your own domain and mailbox, and connect the platform to your relationship history.</p>
+      </div>
+      <div class="step">
+        <span class="step-num">3</span>
+        <h3>Introductions and outreach begin</h3>
+        <p>Andrew makes introductions when they serve both sides, while the platform runs outreach in your name and keeps follow-up moving.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. OFFER ============ -->
+<section id="offer">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">The offer</span>
+      <h2>One membership. <em>Everything in it is aimed at the same goal.</em></h2>
+    </div>
+
+    <div class="offer-box">
+      <div class="offer-price">
+        <h3>Victory Vision Gold</h3>
+        <div class="price">$14,000 <small>/ year</small></div>
+        <p>Billed annually. Limited by how many members Andrew can work with personally.</p>
+        <a class="btn btn-primary btn-block" href="#apply">Request a conversation</a>
+      </div>
+      <ul class="offer-list">
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#bb133e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          <span><strong>Andrew's personal help:</strong> one-on-one setup, direct access, and his judgment on who to reach and how.</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#bb133e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          <span><strong>Introductions</strong> into his network of about 5,200 top executives, made personally when they serve both sides and move your goals forward.</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#bb133e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          <span><strong>The platform</strong> running outreach in your name: your own warmed domain and mailbox, AI drafts in your voice, sending, scheduling, follow-up and 15,000 credits a month.</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#bb133e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          <span><strong>Community:</strong> office hours, group working sessions and the member speaker series.</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#0a3161" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg>
+          <span><strong>Not included:</strong> guaranteed introductions or results, or introductions to investors for a securities offering.</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. LEAD FORM ============ -->
+<section class="lead" id="apply">
+  <div class="container lead-grid">
+    <div class="lead-copy">
+      <span class="kicker">Start the conversation</span>
+      <h2>Tell Andrew <em>who you most need to reach.</em></h2>
+      <p>Send your details and Andrew will follow up personally. The first call is about one question: who are the one or two people who would change your year, and can his network get you to them?</p>
+      <ul>
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#bb133e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          <span>30 minutes, directly with Andrew</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#bb133e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          <span>An honest answer on whether Gold is the right fit</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#bb133e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          <span>No pressure and no group pitch</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="form-card">
+      <h3>Request a conversation</h3>
+      <p class="form-sub">Four quick fields. Andrew replies personally.</p>
+
+      <form action="https://victoryvision.app.n8n.cloud/webhook/engagement/lead-submit" method="POST">
+        <input type="hidden" name="customer_id" value="glaze@vvdoh.com">
+        <input type="hidden" name="slug" value="campaign-my1vv3zb">
+        <input type="hidden" name="source" value="landing">
+
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required placeholder="Your name">
+        </div>
+        <div class="field">
+          <label for="email">Work email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required placeholder="you@yourfirm.com">
+        </div>
+        <div class="field">
+          <label for="company">Company</label>
+          <input type="text" id="company" name="company" autocomplete="organization" required placeholder="Your firm">
+        </div>
+        <div class="field">
+          <label<script>window.trackEvent=window.trackEvent||function(){};(function(){var CID="glaze@vvdoh.com",SLUG="campaign-my1vv3zb",PTYPE="landing";var TRACK="https://victoryvision.app.n8n.cloud/webhook/engagement/track";try{var params=new URLSearchParams(window.location.search);var utm={utm_source:params.get("utm_source")||"",utm_medium:params.get("utm_medium")||"",utm_campaign:params.get("utm_campaign")||"",utm_content:params.get("utm_content")||"",utm_term:params.get("utm_term")||""};var vid=localStorage.getItem("vv_vid");if(!vid){vid="v-"+Math.random().toString(36).slice(2,10)+"-"+Date.now();localStorage.setItem("vv_vid",vid);}if(Object.values(utm).some(function(v){return v;}))sessionStorage.setItem("vv_utm",JSON.stringify(utm));var stored=sessionStorage.getItem("vv_utm");if(stored)utm=JSON.parse(stored);fetch(TRACK,{method:"POST",headers:{"Content-Type":"application/json"},keepalive:true,body:JSON.stringify({customer_id:CID,slug:SLUG,page_type:PTYPE,event_type:"page_view",visitor_id:vid,utm:utm,referrer:document.referrer,user_agent:navigator.userAgent,url:window.location.href})}).catch(function(){});document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("form").forEach(function(f){["utm_source","utm_medium","utm_campaign","utm_content","utm_term","visitor_id","slug"].forEach(function(n){var exists=false;for(var k=0;k<f.elements.length;k++){if(f.elements[k].name===n){exists=true;break;}}if(exists)return;var i=document.createElement("input");i.type="hidden";i.name=n;i.value=n==="visitor_id"?vid:(n==="slug"?SLUG:(utm[n]||""));f.appendChild(i);});f.addEventListener("submit",function(){fetch(TRACK,{method:"POST",headers:{"Content-Type":"application/json"},keepalive:true,body:JSON.stringify({customer_id:CID,slug:SLUG,page_type:PTYPE,event_type:"form_submit",visitor_id:vid,utm:utm,url:window.location.href})}).catch(function(){});});});document.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){fetch(TRACK,{method:"POST",headers:{"Content-Type":"application/json"},keepalive:true,body:JSON.stringify({customer_id:CID,slug:SLUG,page_type:PTYPE,event_type:"link_click",visitor_id:vid,utm:utm,url:a.href})}).catch(function(){});});});}catch(e){}})();</script>
